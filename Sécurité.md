@@ -24,3 +24,5 @@ A la livraison des sources du site Internet, ce n'est pas du tout cette philosop
 
 ### Mesure transitoire
 Un audit de chaque page est en cours pour décomposer les actions sur une Ressource selon les 4 actions définie en début de chapitre et que celles-ci fassent systématiquement appel à la vérification des droits avant n'importe quel changement en base de donnée.
+
+* [[Audit de sécurité en cours|Audits]
