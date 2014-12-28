@@ -8,7 +8,7 @@ La philosophie est basée sur 4 types d'action chacune à deux niveaux d'autoris
 
 Il existe 4 groupes d'utilisateurs : **Administrateur** (niveau **9**), **Commerçant** (niveau **6**), **Membre** (niveau **3**), et **Utilisateur non identifié** (niveau **0**)
 
-A chaque action, la fonction **(`VerifConnection()`)** définie dans _[includes/class.user.php](https://github.com/RopiMons/siteWeb/blob/master/includes/class.user.php)_ est sollicité et détermine si l'utilisateur courant ou son groupe peux accéder à la ressource désirée.
+A chaque action, la fonction (`VerifConnection()`) définie dans _[includes/class.user.php](https://github.com/RopiMons/siteWeb/blob/master/includes/class.user.php)_ est sollicité et détermine si l'utilisateur courant ou son groupe peux accéder à la ressource désirée.
 
 A la livraison des sources du site Internet, ce n'est pas du tout cette philosophie qui a été choisie et pas mal d'issues ont étés ouvertes car les commerçants ne pouvaient accéder à la gestion de leurs commerce, ou changer leurs profil.
 
