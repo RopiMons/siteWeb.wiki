@@ -19,6 +19,8 @@ Pour connaître les éléments pris en charge par la classe Ressource, se réfé
 ### Algorithmique
 A chaque action, la fonction `VerifConnection()` définie dans _[includes/class.user.php](https://github.com/RopiMons/siteWeb/blob/master/includes/class.user.php)_ est sollicité et détermine si l'utilisateur courant ou son groupe peux accéder à la ressource désirée.
 
+### Historique
 A la livraison des sources du site Internet, ce n'est pas du tout cette philosophie qui a été choisie et pas mal d'issues ont étés ouvertes car les commerçants ne pouvaient accéder à la gestion de leurs commerce, ou changer leurs profil.
 
+### Mesure transitoire
 Un audit de chaque page est en cours pour décomposer les actions sur une Ressource selon les 4 actions définie en début de chapitre et que celles-ci fassent systématiquement appel à la vérification des droits avant n'importe quel changement en base de donnée.
