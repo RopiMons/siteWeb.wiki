@@ -4,4 +4,4 @@
 ## Sommaire de ce wiki
 
 1. [[Sécurité du site Internet|Sécurité]]
-    1. [[Audits de sécurité||Audits]]
+    1. [[Audits de sécurité|Audits]]
