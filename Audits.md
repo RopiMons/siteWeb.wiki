@@ -17,6 +17,17 @@ Cette page gère également la page de validation pour les administrateurs des n
 Cette page permet de gérer ses informations personnelles utilisées par les administrateurs du site Internet. Cette page gère le traîtement et l'affichage des données.
 
 **Niveau d'accès minimale** : 3 (Commerçant ou administrateur)
--> Le commerçant ne sais pas modifier ses niveaux d'autorisations alors que l'administrateur oui
+Il n'y a pas de différence entre un administrateur ou un commerçant.
+
+**Modifications suites à l'Audit**
+
+* Les requêtes suivantes ont été restreintes à condition de répondre à l'un de de ces deux conditions : Soit être un administrateur soit être logué sous le nom de la personne qui est modifiée.
+    * Enregistrement des modifications entrées dans le formulaire
+    * Modification du mot de passe
+    * Voir les informations personnels via les champs du formulaire
+
+* Toutes les requêtes passent par le [gestionnaire de requêtes](https://github.com/RopiMons/siteWeb/blob/master/includes/class.editeurRequette.php) et par l’[exécution sûre en base de donnée](https://github.com/RopiMons/siteWeb/blob/master/includes/class.saveDB.php)
+
+* Adaptation de la sémantique en vue d'une meilleures lisibilité du code source
 
 
