@@ -30,4 +30,13 @@ Il n'y a pas de différence entre un administrateur ou un commerçant.
 
 * Adaptation de la sémantique en vue d'une meilleures lisibilité du code source
 
+## manuels.php
 
+[Lien vers la page](https://github.com/RopiMons/siteWeb/blob/master/admin/manuels.php)
+
+Cette page permet de télécharger les manuels d'utilisations réalisés par McDeb.Com
+
+**Niveau d'accès minimale** : 3 (Commerçant ou administrateur)
+
+**Modifications suites à l'Audit**
+/
