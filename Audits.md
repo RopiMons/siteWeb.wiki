@@ -1,5 +1,12 @@
 # Audits de sécurité en cours
 
+## Sommaire
+* Pages terminées
+    * [[manuels.php|Audits#manuelsphp]]
+    * [[mon-compte.php|Audits#mon-comptephp]]
+* Pages en cours d'audit
+    * [[commerce-ajouter.php|Audits#commerce-ajouterphp]]
+
 ## commerce-ajouter.php
 
 [Lien vers la page](https://github.com/RopiMons/siteWeb/blob/master/admin/commerce-ajouter.php)
