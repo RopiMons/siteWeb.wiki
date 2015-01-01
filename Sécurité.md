@@ -5,7 +5,7 @@ Voici les aspects liés à la sécurité du site Internet
 ## Philosophie de la sécurité sur le site Internet
 
 ### Qui sont les utilisateurs du site Internet ?
-Il existe 4 groupes d'utilisateurs : **Administrateur** (Authentifié - niveau **9**), **Commerçant** (Authentifié - niveau **6**), **Membre** (Authentifié - niveau **3**), et **Utilisateur non identifié** (Pas Authentifié - niveau **0**)
+Il existe 4 groupes d'utilisateurs : **Administrateur** (Authentifié - niveau **9**), **Commerçant** (Authentifié - niveau **3**), **Membre** (Authentifié - niveau **1**), et **Utilisateur non identifié** (Pas Authentifié - niveau **0**)
 
 ### Que peuvent faire ces utilisateurs ?
 La philosophie est basée sur 4 types d'action chacune à deux niveaux d'autorisation (Groupe ou propriétaire de la **Ressource**). Les 4 actions possibles sont **View**, **Edit**, **Delete**, **Add**. 
